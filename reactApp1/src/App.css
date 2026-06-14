@@ -1,0 +1,12 @@
+h1 {
+  color: rgb(255, 255, 255);
+  font-size: 3rem;
+  font-family: monospace;
+}
+.box {
+  width: 40%;
+  height: 200px;
+  background: greenyellow;
+  border-radius: 10px;
+  padding: 20px;
+}

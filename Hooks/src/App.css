@@ -1,0 +1,19 @@
+h1 {
+  color: white;
+  font-family: monospace;
+  font-size: 4rem;
+  /* background: rgb(201, 33, 11); */
+}
+button {
+  padding: 15px 12px;
+  text-align: center;
+  background: rgb(8, 7, 7);
+  border: none;
+  border-radius: 10px;
+  color: white;
+}
+button:hover {
+  border: 1px solid
+    lineargradient(90deg, rgba(201, 33, 11, 1) 0%, rgba(201, 33, 11, 1) 100%);
+  cursor: pointer;
+}
